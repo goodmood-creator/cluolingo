@@ -1,0 +1,17 @@
+{
+  "agents": [
+    {
+      "agent_id": "a3327f15be4419799",
+      "agent_type": "claude-code-guide",
+      "started_at": "2026-06-23T16:52:27.436Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-23T16:53:08.180Z",
+      "duration_ms": 40744
+    }
+  ],
+  "total_spawned": 1,
+  "total_completed": 1,
+  "total_failed": 0,
+  "last_updated": "2026-06-23T16:53:08.283Z"
+}

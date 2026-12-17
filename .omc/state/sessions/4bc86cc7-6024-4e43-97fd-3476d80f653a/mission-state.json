@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2026-06-23T16:53:08.180Z",
+  "missions": [
+    {
+      "id": "session:4bc86cc7-6024-4e43-97fd-3476d80f653a:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-06-23T16:52:27.436Z",
+      "updatedAt": "2026-06-23T16:53:08.180Z",
+      "status": "done",
+      "workerCount": 1,
+      "taskCounts": {
+        "total": 1,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 0,
+        "completed": 1,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "claude-code-guide:a3327f1",
+          "role": "claude-code-guide",
+          "ownership": "a3327f15be4419799",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T16:53:08.180Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-start:a3327f15be4419799:2026-06-23T16:52:27.436Z",
+          "at": "2026-06-23T16:52:27.436Z",
+          "kind": "update",
+          "agent": "claude-code-guide:a3327f1",
+          "detail": "started claude-code-guide:a3327f1",
+          "sourceKey": "session-start:a3327f15be4419799"
+        },
+        {
+          "id": "session-stop:a3327f15be4419799:2026-06-23T16:53:08.180Z",
+          "at": "2026-06-23T16:53:08.180Z",
+          "kind": "completion",
+          "agent": "claude-code-guide:a3327f1",
+          "detail": "completed",
+          "sourceKey": "session-stop:a3327f15be4419799"
+        }
+      ]
+    }
+  ]
+}

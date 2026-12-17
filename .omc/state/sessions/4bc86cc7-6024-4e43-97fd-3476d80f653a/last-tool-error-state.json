@@ -1,0 +1,7 @@
+{
+  "tool_name": "Skill",
+  "tool_input_preview": "{\"skill\":\"plugin-dev:command-development\"}",
+  "error": "Shell command failed for pattern \"!`bash /Users/EtonMBP/.claude/plugins/cache/claude-plugins-official/plugin-dev/unknown/scripts/package.sh`\": [stderr]\nbash: /Users/EtonMBP/.claude/plugins/cache/claude-plugins-official/plugin-dev/unknown/scripts/package.sh: No such file or directory",
+  "timestamp": "2026-06-23T15:32:03.946Z",
+  "retry_count": 1
+}
